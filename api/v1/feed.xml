@@ -6,7 +6,16 @@
 <atom:link href="https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Fri, 27 Nov 2026 13:27:38 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 11:50:36 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 1건</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-2bfffa13c155d00e</guid>
+<pubDate>Mon, 30 Nov 2026 11:50:36 GMT</pubDate>
+<category>events</category>
+<description>추가: 모험가의 기록 상시 이벤트 12월 주제 안내 (2026.12.1(화) 오전 0시 ~ 2026.12.31(목) 오후 11시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 변경 1건</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
