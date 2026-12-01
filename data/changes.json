@@ -356,5 +356,20 @@
     "src": [
       "board-events"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "at": "2026-12-01T09:17:09Z",
+    "auto": true,
+    "datasets": [
+      "maintenance"
+    ],
+    "summary": "점검 일정: 12/03 정기점검 06:00~10:00 공지",
+    "details": [
+      "12/3(목) 정기점검 안내 (06:00~10:00) (https://mabinogimobile.nexon.com/News/Notice/3592471)"
+    ],
+    "src": [
+      "board-notice"
+    ]
   }
 ]

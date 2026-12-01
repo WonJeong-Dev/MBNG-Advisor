@@ -91,10 +91,10 @@
       "auto": true,
       "verified_at": "2026-12-01",
       "state": "ok",
-      "revision": 6,
+      "revision": 7,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
-        "schedule": 20
+        "schedule": 21
       }
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/weekly.json",
       "auto": false,
       "verified_at": "2026-11-10",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 3,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/weekly/index.json",
       "tables": {

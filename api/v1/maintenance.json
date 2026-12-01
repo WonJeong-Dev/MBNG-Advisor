@@ -386,6 +386,23 @@
           "board-notice"
         ],
         "planned_end": "10:30"
+      },
+      {
+        "id": "3592471",
+        "kind": "정기",
+        "date": "2026-12-03",
+        "start": "06:00",
+        "end": "10:00",
+        "start_at": "2026-12-03T06:00:00+09:00",
+        "end_at": "2026-12-03T10:00:00+09:00",
+        "completed": false,
+        "canceled": false,
+        "title": "12/3(목) 정기점검 안내 (06:00~10:00)",
+        "url": "https://mabinogimobile.nexon.com/News/Notice/3592471",
+        "posted": "2026-12-01",
+        "src": [
+          "board-notice"
+        ]
       }
     ]
   }
