@@ -38,10 +38,10 @@
       "auto": true,
       "verified_at": "2026-12-02",
       "state": "ok",
-      "revision": 10,
+      "revision": 11,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 26
+        "events": 27
       }
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/leveling-materials.json",
       "auto": false,
       "verified_at": "2026-11-08",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/leveling-materials/index.json",
       "tables": {

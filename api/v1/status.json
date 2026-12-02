@@ -46,8 +46,20 @@
     },
     "leveling-materials": {
       "verified_at": "2026-11-08",
-      "state": "ok",
-      "pending": []
+      "state": "check_needed",
+      "pending": [
+        {
+          "key": "update-3592472",
+          "kind": "post",
+          "title": "12/3(목) 업데이트 노트",
+          "url": "https://mabinogimobile.nexon.com/News/Update/3592472",
+          "date": "2026-12-02",
+          "detected_at": "2026-12-02T09:17:04Z",
+          "matched": [
+            "메인 퀘스트"
+          ]
+        }
+      ]
     },
     "link-bonus": {
       "verified_at": "2026-10-27",
