@@ -11,6 +11,13 @@
   "title": "점검 일정",
   "versions": [
     {
+      "revision": 8,
+      "date": "2026-12-03",
+      "hash": "0c4599904cfb90af",
+      "summary": "점검 일정: 12/03 정기점검 06:00~07:40 완료",
+      "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/8.json"
+    },
+    {
       "revision": 7,
       "date": "2026-12-01",
       "hash": "423b42c50936f383",

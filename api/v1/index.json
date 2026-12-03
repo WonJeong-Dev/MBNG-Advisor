@@ -38,10 +38,10 @@
       "auto": true,
       "verified_at": "2026-12-03",
       "state": "ok",
-      "revision": 11,
+      "revision": 12,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
-        "events": 27
+        "events": 25
       }
     },
     {
@@ -91,7 +91,7 @@
       "auto": true,
       "verified_at": "2026-12-03",
       "state": "ok",
-      "revision": 7,
+      "revision": 8,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json",
       "tables": {
         "schedule": 21

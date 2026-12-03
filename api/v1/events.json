@@ -44,6 +44,51 @@
   "data": {
     "events": [
       {
+        "id": "3592484",
+        "title": "마비노기 모바일 시즌 어워즈 진행 안내",
+        "period": "시즌 어워즈 수상자 발표 : 2026.12.11(금) 시즌3 쇼케이스",
+        "start_date": null,
+        "start_time": null,
+        "start_note": "시즌 어워즈 수상자 발표 : 2026.12.11(금) 시즌3 쇼케이스",
+        "end_date": null,
+        "end_time": null,
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3592484",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3592483",
+        "title": "(추가) 시즌 어워즈 이벤트 안내",
+        "period": "2026.12.3(목) 점검 후 ~ 2026.12.16(수) 오후 11시 59분까지",
+        "start_date": "2026-12-03",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2026-12-16",
+        "end_time": "23:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3592483",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
+        "id": "3592481",
+        "title": "손자국메달 온타임 이벤트 안내",
+        "period": "2026.12.3(목) 점검 후 ~ 2026.12.31(목) 오후 11시 59분까지",
+        "start_date": "2026-12-03",
+        "start_time": null,
+        "start_note": "점검 후",
+        "end_date": "2026-12-31",
+        "end_time": "23:59",
+        "end_note": null,
+        "url": "https://mabinogimobile.nexon.com/News/Events/3592481",
+        "src": [
+          "board-events"
+        ]
+      },
+      {
         "id": "3592478",
         "title": "마족 토벌 미션 이벤트 안내",
         "period": "2026.12.3(목) 점검 후 ~ 2026.12.16(수) 오후 11시 59분까지",
@@ -104,21 +149,6 @@
         ]
       },
       {
-        "id": "3582609",
-        "title": "(수정) 모험가 길드의 보급상점 이벤트 안내",
-        "period": "2026.11.19(목) 점검 후 ~ 2026.12.3(목) 오전 5시 59분까지",
-        "start_date": "2026-11-19",
-        "start_time": null,
-        "start_note": "점검 후",
-        "end_date": "2026-12-03",
-        "end_time": "05:59",
-        "end_note": null,
-        "url": "https://mabinogimobile.nexon.com/News/Events/3582609",
-        "src": [
-          "board-events"
-        ]
-      },
-      {
         "id": "3582608",
         "title": "(수정) 간식 준비를 도와달라냥 이벤트 안내",
         "period": "2026.11.19(목) 점검 후 ~ 2026.12.16(수) 오후 11시 59분까지",
@@ -134,36 +164,6 @@
         ]
       },
       {
-        "id": "3579317",
-        "title": "뱅가드 브리치 미션 이벤트 안내",
-        "period": "2026.11.12(목) 점검 후 ~ 2026.12.3(목) 오전 5시 59분까지",
-        "start_date": "2026-11-12",
-        "start_time": null,
-        "start_note": "점검 후",
-        "end_date": "2026-12-03",
-        "end_time": "05:59",
-        "end_note": null,
-        "url": "https://mabinogimobile.nexon.com/News/Events/3579317",
-        "src": [
-          "board-events"
-        ]
-      },
-      {
-        "id": "3579316",
-        "title": "(수정) 마족 토벌 미션 이벤트 안내",
-        "period": "2026.11.12(목) 점검 후 ~ 2026.12.3(목) 오전 5시 59분까지",
-        "start_date": "2026-11-12",
-        "start_time": null,
-        "start_note": "점검 후",
-        "end_date": "2026-12-03",
-        "end_time": "05:59",
-        "end_note": null,
-        "url": "https://mabinogimobile.nexon.com/News/Events/3579316",
-        "src": [
-          "board-events"
-        ]
-      },
-      {
         "id": "3579315",
         "title": "던바튼의 비밀 자경단 이벤트 안내",
         "period": "2026.11.12(목) 점검 후 ~ 2026.12.16(수) 오후 11시 59분까지",
@@ -174,36 +174,6 @@
         "end_time": "23:59",
         "end_note": null,
         "url": "https://mabinogimobile.nexon.com/News/Events/3579315",
-        "src": [
-          "board-events"
-        ]
-      },
-      {
-        "id": "3575399",
-        "title": "(추가) 마비노기 모바일 콜라보 기념 신규/복귀 모험가님을 위한 넥슨캐시 플레이 미션 이벤트 안내",
-        "period": "2026.11.5(목) 점검 후 ~ 2026.12.2(수) 오후 11시 59분까지",
-        "start_date": "2026-11-05",
-        "start_time": null,
-        "start_note": "점검 후",
-        "end_date": "2026-12-02",
-        "end_time": "23:59",
-        "end_note": null,
-        "url": "https://mabinogimobile.nexon.com/News/Events/3575399",
-        "src": [
-          "board-events"
-        ]
-      },
-      {
-        "id": "3571432",
-        "title": "(추가) 주술회전 X 마비노기 모바일 콜라보 이벤트 안내",
-        "period": "2026.11.5(목) 점검 후 ~ 2026.12.3(목) 오전 5시 59분까지",
-        "start_date": "2026-11-05",
-        "start_time": null,
-        "start_note": "점검 후",
-        "end_date": "2026-12-03",
-        "end_time": "05:59",
-        "end_note": null,
-        "url": "https://mabinogimobile.nexon.com/News/Events/3571432",
         "src": [
           "board-events"
         ]

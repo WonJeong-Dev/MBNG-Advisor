@@ -6,7 +6,32 @@
 <atom:link href="https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Wed, 02 Dec 2026 09:17:19 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:56:12 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 3건, 종료 5건</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-4a10d3c2a3afbb6b</guid>
+<pubDate>Thu, 03 Dec 2026 08:56:12 GMT</pubDate>
+<category>events</category>
+<description>추가: 마비노기 모바일 시즌 어워즈 진행 안내 (시즌 어워즈 수상자 발표 : 2026.12.11(금) 시즌3 쇼케이스)
+추가: (추가) 시즌 어워즈 이벤트 안내 (2026.12.3(목) 점검 후 ~ 2026.12.16(수) 오후 11시 59분까지)
+추가: 손자국메달 온타임 이벤트 안내 (2026.12.3(목) 점검 후 ~ 2026.12.31(목) 오후 11시 59분까지)
+종료: (수정) 모험가 길드의 보급상점 이벤트 안내
+종료: 뱅가드 브리치 미션 이벤트 안내
+종료: (수정) 마족 토벌 미션 이벤트 안내
+종료: (추가) 마비노기 모바일 콜라보 기념 신규/복귀 모험가님을 위한 넥슨캐시 플레이 미션 이벤트 안내
+종료: (추가) 주술회전 X 마비노기 모바일 콜라보 이벤트 안내
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
+<item>
+<title>점검 일정 · 점검 일정: 12/03 정기점검 06:00~07:40 완료</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
+<guid isPermaLink="false">mbng-c2e79e42167f445d</guid>
+<pubDate>Thu, 03 Dec 2026 08:56:06 GMT</pubDate>
+<category>maintenance</category>
+<description>(완료) 12/3(목) 정기점검 안내 (06:00~07:40) (https://mabinogimobile.nexon.com/News/Notice/3592471)
+출처: 공지사항(점검 공지) https://mabinogimobile.nexon.com/News/Notice</description>
+</item>
 <item>
 <title>진행 중 이벤트 · 진행 중 이벤트: 추가 1건</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
