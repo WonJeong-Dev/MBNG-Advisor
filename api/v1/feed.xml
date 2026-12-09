@@ -6,7 +6,16 @@
 <atom:link href="https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/feed.xml" rel="self" type="application/rss+xml"/>
 <description>마비노기 모바일 공식 글·게임 확인 기반 데이터의 값 변경과 재확인 기록. 넥슨과 무관한 팬 프로젝트입니다. 게임 명칭과 콘텐츠의 권리는 넥슨코리아에 있습니다.</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:12:57 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:17:12 GMT</lastBuildDate>
+<item>
+<title>진행 중 이벤트 · 진행 중 이벤트: 추가 1건</title>
+<link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json</link>
+<guid isPermaLink="false">mbng-c6654b0d2cadc5dd</guid>
+<pubDate>Wed, 09 Dec 2026 09:17:12 GMT</pubDate>
+<category>events</category>
+<description>추가: 모닥불 옆에서 이벤트 안내 (2026.12.16(수) 오후 6시 ~ 2026.12.16(수) 오후 11시 59분까지)
+출처: 이벤트 게시판(진행중) https://mabinogimobile.nexon.com/News/Events?headlineId=2501</description>
+</item>
 <item>
 <title>점검 일정 · 점검 일정: 12/10 정기점검 06:00~10:00 공지</title>
 <link>https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/maintenance/index.json</link>
