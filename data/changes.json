@@ -468,5 +468,20 @@
     "src": [
       "board-notice"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "at": "2026-12-11T12:17:13Z",
+    "auto": true,
+    "datasets": [
+      "events"
+    ],
+    "summary": "진행 중 이벤트: 추가 1건",
+    "details": [
+      "추가: 시즌3 \"BIG CAMPFIRE SHOWCASE\" 방송 기념 온타임 이벤트 안내 (2026.12.11(금) 오후 9시 ~ 2027.01.13(수) 오후 11시 59분까지)"
+    ],
+    "src": [
+      "board-events"
+    ]
   }
 ]
