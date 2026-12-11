@@ -38,7 +38,7 @@
       "auto": true,
       "verified_at": "2026-12-11",
       "state": "ok",
-      "revision": 14,
+      "revision": 15,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/events/index.json",
       "tables": {
         "events": 27
@@ -130,7 +130,7 @@
       "url": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/summon-barrier.json",
       "auto": false,
       "verified_at": "2026-11-09",
-      "state": "ok",
+      "state": "check_needed",
       "revision": 1,
       "history": "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/history/summon-barrier/index.json",
       "tables": {
